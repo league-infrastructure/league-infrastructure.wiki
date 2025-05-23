@@ -52,7 +52,7 @@ git commit -m "Add encrypted secrets"
 To see which files are encrypted, run:
 
 ```bash
-git-crypt status | grep -v not
+git-crypt status -e
 ```
 
 ### 5. Distribute Access Keys
