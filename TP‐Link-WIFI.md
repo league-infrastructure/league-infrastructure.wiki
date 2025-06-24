@@ -12,3 +12,10 @@ The TP-Link AC750 Travel Router can wirelessly connect to a site's WIFI while of
 3) Visit http://tplinkwifi.net to get to the routers admin interface.
 4) In the left menu bar, select "Quick Setup"
 
+Here are the configurations for each page: 
+
+* WAN Connection Type: Dynamic IP
+* AP List: select the classroom wifi network SSID name. 
+* Wireless->Client Setting: Enter the classroom WIFI password. 
+
+After a few seconds, you should have a fully configured network. 
