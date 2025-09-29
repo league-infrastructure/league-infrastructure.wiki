@@ -5,7 +5,7 @@ The TP-Link AC750 Travel Router can wirelessly connect to a site's WIFI while of
 
 ## Setup
 
-1) Plug in the router. It will create two wifi networks. You can use either.  
+1) Plug in the router to USB power. It will create two wifi networks. You can use either.  
   * The_LEAGUE_2.4G
   * The_LEAGUE_5G
 2) Be sure the side switch on the router is set to 'Share Hotspot'
