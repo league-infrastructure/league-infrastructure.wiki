@@ -226,9 +226,17 @@ This keeps the production host simpler at the cost of trusting CI with the decry
    age-keygen -o ~/.config/sops/age/keys.txt
    ```
 
-3. Send your **public key** (`age1...`) to a maintainer. Never send the private key.
+3. Add your public key to `.sops.yaml`:
 
-4. Wait for a maintainer to add you and push the updated secrets.
+   ```yaml
+   creation_rules:
+     - path_regex: secrets/.*\.env$
+       age: >-
+         age1existingdev,
+         age1cipublickey,
+         age1newdevpublickey
+   ```
+4. Wait for a maintainer to  push the updated secrets.
 
 5. Pull and decrypt:
 
@@ -239,16 +247,7 @@ This keeps the production host simpler at the cost of trusting CI with the decry
 
 ### For the maintainer
 
-1. Add the new developer's public key to `.sops.yaml`:
-
-   ```yaml
-   creation_rules:
-     - path_regex: secrets/.*\.env$
-       age: >-
-         age1existingdev,
-         age1cipublickey,
-         age1newdevpublickey
-   ```
+1. Pull to get new developers public key in `.sops.yaml`
 
 2. Re-encrypt all secret files so they can be decrypted with the new key:
 
